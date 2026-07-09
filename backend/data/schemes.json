@@ -1,0 +1,134 @@
+[
+  {
+    "id": "pm_kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "description": "A central sector scheme providing income support of Rs 6,000 per year in three equal installments to all landholding farmer families.",
+    "criteria": {
+      "min_age": 18,
+      "max_age": 120,
+      "max_income": 300000.0,
+      "categories": ["All"],
+      "states": ["All"],
+      "occupations": ["Farmer"],
+      "genders": ["All"]
+    },
+    "required_documents": [
+      "Land ownership documents (Khatauni/Patta)",
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Mobile number registered with Aadhaar"
+    ],
+    "application_steps": [
+      "Go to the PM-KISAN official portal (pmkisan.gov.in).",
+      "Click on 'New Farmer Registration' in the Farmers Corner.",
+      "Enter your Aadhaar number, choose rural/urban status, and select your state.",
+      "Fill in personal details, bank account details, and land holdings data.",
+      "Upload the required documents and submit for approval."
+    ]
+  },
+  {
+    "id": "pmjdy",
+    "name": "PMJDY (Pradhan Mantri Jan Dhan Yojana)",
+    "description": "A national mission for financial inclusion to ensure access to financial services namely, basic savings bank accounts, credit, insurance, pension, in an affordable manner.",
+    "criteria": {
+      "min_age": 10,
+      "max_age": 120,
+      "max_income": null,
+      "categories": ["All"],
+      "states": ["All"],
+      "occupations": ["All"],
+      "genders": ["All"]
+    },
+    "required_documents": [
+      "Aadhaar Card or PAN Card or Voter ID",
+      "Passport size photographs",
+      "Address proof (if Aadhaar is not updated)"
+    ],
+    "application_steps": [
+      "Visit any public/private bank branch or contact a Bank Mitra.",
+      "Request a PMJDY account opening form.",
+      "Fill in details and attach your Aadhaar card and photographs.",
+      "Submit the form to get a Zero Balance Account and a free RuPay Debit Card."
+    ]
+  },
+  {
+    "id": "post_matric_scholarship",
+    "name": "Post Matric Scholarship Scheme",
+    "description": "Financial assistance for students belonging to SC, ST, and OBC categories to pursue post-matric or post-secondary courses.",
+    "criteria": {
+      "min_age": 15,
+      "max_age": 30,
+      "max_income": 250000.0,
+      "categories": ["OBC", "SC", "ST"],
+      "states": ["All"],
+      "occupations": ["Student"],
+      "genders": ["All"]
+    },
+    "required_documents": [
+      "Caste/Category Certificate",
+      "Income Certificate of parents",
+      "Mark sheets of previous qualifying examinations",
+      "Fees Receipt of current academic year",
+      "Bonafide Student Certificate from institution"
+    ],
+    "application_steps": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) or state scholarship portal.",
+      "Login and complete the scholarship profile.",
+      "Select 'Post Matric Scholarship' from the scheme list.",
+      "Fill in academic records, category details, and parental income details.",
+      "Upload required certificates and submit. Take a printout for submission to your college."
+    ]
+  },
+  {
+    "id": "mahila_samman",
+    "name": "Mahila Samman Savings Certificate",
+    "description": "A small savings scheme for women and girls offering a fixed interest rate of 7.5% per annum for a tenure of 2 years.",
+    "criteria": {
+      "min_age": 0,
+      "max_age": 120,
+      "max_income": null,
+      "categories": ["All"],
+      "states": ["All"],
+      "occupations": ["All"],
+      "genders": ["Female"]
+    },
+    "required_documents": [
+      "Aadhaar Card of the woman or girl child",
+      "PAN Card",
+      "Post Office or Bank account details",
+      "Birth Certificate (if opened on behalf of a minor girl)"
+    ],
+    "application_steps": [
+      "Visit your nearest Post Office or authorized bank.",
+      "Ask for the Mahila Samman Savings Certificate application form (Form I).",
+      "Fill out the application, deposit details, and attach KYC documents.",
+      "Submit the form along with cash or cheque deposit (minimum Rs 1,000, maximum Rs 2 Lakhs)."
+    ]
+  },
+  {
+    "id": "ladli_behna",
+    "name": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+    "description": "A state scheme in Madhya Pradesh providing monthly financial assistance of Rs 1,250 to eligible women to enhance their self-reliance and health.",
+    "criteria": {
+      "min_age": 21,
+      "max_age": 60,
+      "max_income": 250000.0,
+      "categories": ["All"],
+      "states": ["Madhya Pradesh"],
+      "occupations": ["All"],
+      "genders": ["Female"]
+    },
+    "required_documents": [
+      "Resident certificate of Madhya Pradesh or Local Address Proof",
+      "Samagra Family ID / Member ID",
+      "Aadhaar Card linked with Bank Account",
+      "Active Mobile number"
+    ],
+    "application_steps": [
+      "Visit your local Gram Panchayat, Ward office, or Anganwadi center.",
+      "Fill in the application form manually with Samagra ID and Aadhaar.",
+      "Attend the registration camp for biometric verification and photo upload.",
+      "Once approved, monthly funds are directly transferred via Aadhaar Enabled Payment System (AEPS)."
+    ]
+  }
+]

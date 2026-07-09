@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#B3122E" stroke-width="2"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#B3122E" stroke-width="0.75" stroke-dasharray="3 4"/>
+  <circle cx="100" cy="100" r="56" fill="none" stroke="#B3122E" stroke-width="1.5"/>
+
+  <!-- Central Ashoka Wheel simplified -->
+  <circle cx="100" cy="100" r="18" fill="none" stroke="#B3122E" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="3" fill="#B3122E"/>
+  <!-- Spokes -->
+  <line x1="100" y1="82" x2="100" y2="118" stroke="#B3122E" stroke-width="1"/>
+  <line x1="82" y1="100" x2="118" y2="100" stroke="#B3122E" stroke-width="1"/>
+  <line x1="87.3" y1="87.3" x2="112.7" y2="112.7" stroke="#B3122E" stroke-width="1"/>
+  <line x1="112.7" y1="87.3" x2="87.3" y2="112.7" stroke="#B3122E" stroke-width="1"/>
+  <line x1="84.8" y1="93" x2="115.2" y2="107" stroke="#B3122E" stroke-width="0.6"/>
+  <line x1="93" y1="84.8" x2="107" y2="115.2" stroke="#B3122E" stroke-width="0.6"/>
+  <line x1="107" y1="84.8" x2="93" y2="115.2" stroke="#B3122E" stroke-width="0.6"/>
+  <line x1="115.2" y1="93" x2="84.8" y2="107" stroke="#B3122E" stroke-width="0.6"/>
+  <line x1="85.9" y1="96" x2="114.1" y2="104" stroke="#B3122E" stroke-width="0.4"/>
+  <line x1="96" y1="85.9" x2="104" y2="114.1" stroke="#B3122E" stroke-width="0.4"/>
+  <line x1="104" y1="85.9" x2="96" y2="114.1" stroke="#B3122E" stroke-width="0.4"/>
+  <line x1="114.1" y1="96" x2="85.9" y2="104" stroke="#B3122E" stroke-width="0.4"/>
+
+  <!-- Circular text path -->
+  <defs>
+    <path id="topArc" d="M 20 100 A 80 80 0 0 1 180 100"/>
+    <path id="botArc" d="M 22 108 A 80 80 0 0 0 178 108"/>
+  </defs>
+  <text font-family="Georgia, serif" font-size="10" fill="#B3122E" letter-spacing="4">
+    <textPath href="#topArc" startOffset="8%">SEVA SAHAYAK · सेवा सहायक ·</textPath>
+  </text>
+  <text font-family="Georgia, serif" font-size="8.5" fill="#B3122E" letter-spacing="3">
+    <textPath href="#botArc" startOffset="12%">PUBLIC SERVICE · DIGITAL INDIA</textPath>
+  </text>
+
+  <!-- Decorative corner diamonds -->
+  <polygon points="100,66 103,70 100,74 97,70" fill="#B3122E" opacity="0.6"/>
+  <polygon points="100,126 103,130 100,134 97,130" fill="#B3122E" opacity="0.6"/>
+  <polygon points="66,100 70,97 74,100 70,103" fill="#B3122E" opacity="0.6"/>
+  <polygon points="126,100 130,97 134,100 130,103" fill="#B3122E" opacity="0.6"/>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "appName": "Public Service Assistant",
+  "version": "1.0.0",
+  "environment": "development",
+  "backend": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "debug": true,
+    "groqApiKey": "",
+    "groqModel": "llama-3.3-70b-versatile",
+    "embeddingModel": "all-MiniLM-L6-v2",
+    "knowledgeBaseDir": "knowledge_base/schemes",
+    "chromaDir": "backend/chroma_db/schemes",
+    "schemesCollection": "public_service_schemes"
+  },
+  "frontend": {
+    "port": 5173,
+    "apiBaseUrl": "http://127.0.0.1:8000"
+  },
+  "features": {
+    "voiceInput": true,
+    "textToSpeech": true,
+    "eligibilityCheck": true
+  }
+}
