@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SchoolGPT — AI-Powered School Assistant</title>
+  <meta name="description" content="SchoolGPT: Ask questions about CBSE textbooks and school information using AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════ SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="logo">
+      <span class="logo-icon">🎓</span>
+      <span class="logo-text">SchoolGPT</span>
+    </div>
+    <button class="sidebar-toggle" id="sidebarToggle" title="Toggle sidebar">☰</button>
+  </div>
+
+  <!-- Mode Selector -->
+  <div class="mode-section">
+    <p class="section-label">MODE</p>
+    <div class="mode-buttons">
+      <button class="mode-btn active" id="modeAuto" data-mode="auto">
+        <span class="mode-icon">🔮</span> Auto Detect
+      </button>
+      <button class="mode-btn" id="modeAcademic" data-mode="academic">
+        <span class="mode-icon">📚</span> Academic
+      </button>
+      <button class="mode-btn" id="modeSchool" data-mode="school">
+        <span class="mode-icon">🏫</span> School Info
+      </button>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-section">
+    <p class="section-label">DATABASE STATUS</p>
+    <div class="stat-item" id="statAcademic">
+      <span class="stat-dot academic"></span>
+      <span class="stat-label">Textbooks</span>
+      <span class="stat-count" id="countAcademic">—</span>
+    </div>
+    <div class="stat-item" id="statSchool">
+      <span class="stat-dot school"></span>
+      <span class="stat-label">School Data</span>
+      <span class="stat-count" id="countSchool">—</span>
+    </div>
+  </div>
+
+  <!-- Upload Section -->
+  <div class="upload-section">
+    <p class="section-label">UPLOAD DATA</p>
+
+    <div class="upload-card" id="uploadPdfCard">
+      <div class="upload-icon">📄</div>
+      <p class="upload-title">Upload PDF</p>
+      <p class="upload-hint">Textbook or school document</p>
+      <select id="pdfType" class="upload-select">
+        <option value="academic">📚 Academic Textbook</option>
+        <option value="school">🏫 School Document</option>
+      </select>
+      <label class="upload-btn" for="pdfInput">Choose PDF</label>
+      <input type="file" id="pdfInput" accept=".pdf" hidden />
+    </div>
+
+    <div class="upload-card" id="uploadExcelCard">
+      <div class="upload-icon">📊</div>
+      <p class="upload-title">Upload Excel / CSV</p>
+      <p class="upload-hint">Marks, fees, or staff data</p>
+      <select id="excelCategory" class="upload-select">
+        <option value="marks">📊 Student Marks</option>
+        <option value="fees">💰 Fee Structure</option>
+        <option value="staff">👩‍🏫 Staff Data</option>
+        <option value="general">📁 General</option>
+      </select>
+      <label class="upload-btn" for="excelInput">Choose File</label>
+      <input type="file" id="excelInput" accept=".xlsx,.xls,.csv" hidden />
+    </div>
+
+    <div class="upload-status" id="uploadStatus"></div>
+  </div>
+
+  <!-- Quick Questions -->
+  <div class="quick-section">
+    <p class="section-label">QUICK QUESTIONS</p>
+    <div class="quick-chips" id="quickChips">
+      <button class="chip" data-q="What is photosynthesis?">🌱 Photosynthesis</button>
+      <button class="chip" data-q="Explain the human nervous system.">🧠 Nervous System</button>
+      <button class="chip" data-q="How many students scored above 480 marks?">📊 Top Scorers</button>
+      <button class="chip" data-q="What is the fee structure for Class 10?">💰 Fee Structure</button>
+      <button class="chip" data-q="Tell me about the school's sports achievements.">🏆 Sports</button>
+      <button class="chip" data-q="Who are the teachers in the school?">👩‍🏫 Staff Info</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ═══════════════════════════════════════════════════════ MAIN CHAT -->
+<main class="main" id="main">
+
+  <!-- Header -->
+  <header class="chat-header">
+    <div class="header-left">
+      <button class="sidebar-toggle-mobile" id="sidebarToggleMobile">☰</button>
+      <div class="header-info">
+        <h1>SchoolGPT</h1>
+        <span class="header-subtitle" id="headerMode">🔮 Auto Mode — Ask anything</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot online"></span>
+        <span>API Connected</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Chat Messages -->
+  <section class="chat-messages" id="chatMessages">
+    <!-- Welcome message -->
+    <div class="message bot-message welcome-message">
+      <div class="message-avatar">🎓</div>
+      <div class="message-content">
+        <div class="message-bubble">
+          <p>👋 Hello! I'm <strong>SchoolGPT</strong>, your AI-powered school assistant.</p>
+          <p>I can help you with:</p>
+          <ul>
+            <li>📚 <strong>Academic Q&A</strong> — Questions from CBSE textbooks</li>
+            <li>🏫 <strong>School Info</strong> — Student marks, fees, sports, staff</li>
+          </ul>
+          <p>💡 <em>First time?</em> Run <code>python create_sample_data.py</code> and then <code>python ingest.py</code> in the backend folder to load sample data, then start asking!</p>
+        </div>
+        <span class="message-time">Just now</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Typing Indicator (hidden by default) -->
+  <div class="typing-indicator" id="typingIndicator" style="display:none;">
+    <div class="message-avatar">🎓</div>
+    <div class="typing-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- Chat Input -->
+  <footer class="chat-footer">
+    <div class="input-container">
+      <textarea
+        id="chatInput"
+        class="chat-input"
+        placeholder="Ask a question... (e.g. What is photosynthesis? or How many students scored above 480?)"
+        rows="1"
+        maxlength="1000"
+      ></textarea>
+      <button class="send-btn" id="sendBtn" title="Send message">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+          <path d="M3.478 2.405a.75.75 0 00-.926.94l2.432 7.905H13.5a.75.75 0 010 1.5H4.984l-2.432 7.905a.75.75 0 00.926.94 60.519 60.519 0 0018.445-8.986.75.75 0 000-1.218A60.517 60.517 0 003.478 2.405z" />
+        </svg>
+      </button>
+    </div>
+    <p class="input-hint">Press Enter to send • Shift+Enter for new line</p>
+  </footer>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

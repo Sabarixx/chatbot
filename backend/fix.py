@@ -1,0 +1,7 @@
+﻿content = open('create_sample_data.py', 'r', encoding='utf-8').read()
+content = content.replace(u'\u2014', '-')
+content = content.replace(u'\u2013', '-')
+content = content.replace(u'\u2018', "'")
+content = content.replace(u'\u2019', "'")
+open('create_sample_data.py', 'w', encoding='utf-8').write(content)
+print('Done! All special characters replaced.')

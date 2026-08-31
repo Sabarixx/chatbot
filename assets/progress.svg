@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pgrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="pgrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="pgrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="pgrad4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=JetBrains+Mono:wght@600&amp;display=swap');
+      text { font-family: 'Outfit', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', monospace; }
+
+      @keyframes fillBar1 { from { width: 0px; } to { width: 440px; } }
+      @keyframes fillBar2 { from { width: 0px; } to { width: 440px; } }
+      @keyframes fillBar3 { from { width: 0px; } to { width: 420px; } }
+      @keyframes fillBar4 { from { width: 0px; } to { width: 410px; } }
+
+      .bar1 { animation: fillBar1 1.6s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      .bar2 { animation: fillBar2 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      .bar3 { animation: fillBar3 2.0s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      .bar4 { animation: fillBar4 2.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .bar1, .bar2, .bar3, .bar4 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1000" height="240" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Left Column -->
+  <!-- 1. Academic RAG Core -->
+  <g transform="translate(40, 35)">
+    <text x="0" y="0" font-size="14" font-weight="700" fill="#f8fafc">📚 Academic RAG Pipeline (NCERT/CBSE)</text>
+    <text x="440" y="0" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="end" class="mono">100%</text>
+    <rect x="0" y="10" width="440" height="10" rx="5" fill="#1e293b" />
+    <rect x="0" y="10" width="440" height="10" rx="5" fill="url(#pgrad1)" class="bar1" />
+  </g>
+
+  <!-- 2. School Intelligence Engine -->
+  <g transform="translate(40, 100)">
+    <text x="0" y="0" font-size="14" font-weight="700" fill="#f8fafc">🏫 School Data Intelligence (Excel/CSV/Marks)</text>
+    <text x="440" y="0" font-size="13" font-weight="700" fill="#ec4899" text-anchor="end" class="mono">100%</text>
+    <rect x="0" y="10" width="440" height="10" rx="5" fill="#1e293b" />
+    <rect x="0" y="10" width="440" height="10" rx="5" fill="url(#pgrad2)" class="bar2" />
+  </g>
+
+  <!-- Right Column -->
+  <!-- 3. Local Sentence Transformers & ChromaDB -->
+  <g transform="translate(520, 35)">
+    <text x="0" y="0" font-size="14" font-weight="700" fill="#f8fafc">⚡ Local Vector Store &amp; Embeddings</text>
+    <text x="440" y="0" font-size="13" font-weight="700" fill="#34d399" text-anchor="end" class="mono">95%</text>
+    <rect x="0" y="10" width="440" height="10" rx="5" fill="#1e293b" />
+    <rect x="0" y="10" width="420" height="10" rx="5" fill="url(#pgrad3)" class="bar3" />
+  </g>
+
+  <!-- 4. Interactive Glassmorphic Web UI -->
+  <g transform="translate(520, 100)">
+    <text x="0" y="0" font-size="14" font-weight="700" fill="#f8fafc">✨ Glassmorphic Web App &amp; Live Citations</text>
+    <text x="440" y="0" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="end" class="mono">95%</text>
+    <rect x="0" y="10" width="440" height="10" rx="5" fill="#1e293b" />
+    <rect x="0" y="10" width="410" height="10" rx="5" fill="url(#pgrad4)" class="bar4" />
+  </g>
+
+  <!-- Bottom Metric Counters -->
+  <g transform="translate(0, 165)">
+    <line x1="40" y1="0" x2="960" y2="0" stroke="#1e293b" stroke-width="1" />
+    
+    <g transform="translate(80, 28)">
+      <text x="0" y="0" font-size="20" font-weight="800" fill="#38bdf8" class="mono">&lt; 150ms</text>
+      <text x="0" y="20" font-size="11" fill="#94a3b8">Vector Search Latency</text>
+    </g>
+
+    <g transform="translate(320, 28)">
+      <text x="0" y="0" font-size="20" font-weight="800" fill="#a855f7" class="mono">100% Local</text>
+      <text x="0" y="20" font-size="11" fill="#94a3b8">Private Embeddings</text>
+    </g>
+
+    <g transform="translate(560, 28)">
+      <text x="0" y="0" font-size="20" font-weight="800" fill="#10b981" class="mono">Dual-Engine</text>
+      <text x="0" y="20" font-size="11" fill="#94a3b8">Academic + Operations</text>
+    </g>
+
+    <g transform="translate(800, 28)">
+      <text x="0" y="0" font-size="20" font-weight="800" fill="#ec4899" class="mono">Zero Leak</text>
+      <text x="0" y="20" font-size="11" fill="#94a3b8">Strict Grounded Citations</text>
+    </g>
+  </g>
+</svg>

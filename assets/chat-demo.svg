@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="demoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <linearGradient id="botAvatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <linearGradient id="userAvatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap');
+      text { font-family: 'Outfit', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', monospace; }
+
+      @keyframes messageSlide1 {
+        0% { opacity: 0; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+
+      @keyframes messageSlide2 {
+        0%, 30% { opacity: 0; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+
+      .msg1 { animation: messageSlide1 0.8s ease-out forwards; }
+      .msg2 { animation: messageSlide2 1.6s ease-out forwards; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .msg1, .msg2 { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="950" height="480" rx="18" fill="url(#demoBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Window Bar -->
+  <g transform="translate(24, 20)">
+    <circle cx="0" cy="0" r="6" fill="#ef4444" />
+    <circle cx="20" cy="0" r="6" fill="#f59e0b" />
+    <circle cx="40" cy="0" r="6" fill="#10b981" />
+    <text x="70" y="4" font-size="12" fill="#64748b" font-weight="600">SchoolGPT Live Intelligence Terminal</text>
+    <rect x="740" y="-12" width="130" height="24" rx="12" fill="#1e293b" />
+    <circle cx="754" cy="0" r="4" fill="#10b981" />
+    <text x="766" y="4" font-size="11" font-weight="600" fill="#34d399">API CONNECTED</text>
+  </g>
+
+  <line x1="0" y1="42" x2="950" y2="42" stroke="#1e293b" stroke-width="1" />
+
+  <!-- 1. User Message -->
+  <g class="msg1" transform="translate(180, 75)">
+    <rect x="0" y="0" width="710" height="52" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="24" y="32" font-size="14.5" fill="#f8fafc" font-weight="500">What is the balanced equation and key steps for photosynthesis in Class 10 Science?</text>
+    <g transform="translate(660, 10)">
+      <circle cx="16" cy="16" r="16" fill="url(#userAvatarGrad)" />
+      <text x="16" y="21" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">U</text>
+    </g>
+  </g>
+
+  <!-- 2. Assistant Response -->
+  <g class="msg2" transform="translate(50, 150)">
+    <g transform="translate(0, 10)">
+      <circle cx="18" cy="18" r="18" fill="url(#botAvatarGrad)" />
+      <text x="18" y="23" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">🤖</text>
+    </g>
+
+    <rect x="52" y="0" width="838" height="235" rx="14" fill="#0f172a" stroke="#4f46e5" stroke-width="1.2" />
+    
+    <!-- Mode Tag -->
+    <rect x="74" y="16" width="105" height="22" rx="11" fill="#312e81" />
+    <text x="86" y="31" font-size="11" font-weight="700" fill="#a5b4fc">📚 ACADEMIC</text>
+
+    <!-- Response Content -->
+    <text x="74" y="65" font-size="14" fill="#e2e8f0" font-weight="400">
+      According to CBSE Class 10 Science (Chapter 6: Life Processes), photosynthesis is summarized by:
+    </text>
+    
+    <!-- Equation Box -->
+    <rect x="74" y="80" width="790" height="34" rx="8" fill="#1e293b" />
+    <text x="90" y="102" font-size="13" fill="#38bdf8" font-weight="600" class="mono">
+      6CO₂ + 12H₂O + Chlorophyll + Sunlight ➔ C₆H₁₂O₆ + 6O₂ + 6H₂O
+    </text>
+
+    <text x="74" y="138" font-size="13.5" fill="#cbd5e1" font-weight="400">
+      1. Absorption of light energy by chlorophyll.
+    </text>
+    <text x="74" y="158" font-size="13.5" fill="#cbd5e1" font-weight="400">
+      2. Conversion of light energy to chemical energy &amp; splitting of water into hydrogen and oxygen.
+    </text>
+
+    <!-- Citation Chips Section -->
+    <line x1="74" y1="180" x2="864" y2="180" stroke="#1e293b" stroke-width="1" />
+    <text x="74" y="202" font-size="11.5" font-weight="700" fill="#94a3b8">VERIFIED SOURCES (4 Chunks Found):</text>
+    
+    <g transform="translate(74, 210)">
+      <rect x="0" y="0" width="230" height="20" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+      <text x="8" y="14" font-size="10.5" fill="#38bdf8" class="mono">📖 Science_Class10_Ch6 (p. 1) • 68%</text>
+
+      <rect x="240" y="0" width="230" height="20" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+      <text x="248" y="14" font-size="10.5" fill="#38bdf8" class="mono">📖 Science_Class10_Ch6 (p. 2) • 33%</text>
+
+      <rect x="480" y="0" width="220" height="20" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" />
+      <text x="488" y="14" font-size="10.5" fill="#a855f7" class="mono">📄 jesc101.pdf (p. 7) • 29%</text>
+    </g>
+  </g>
+
+  <!-- Input Bar Mockup -->
+  <g transform="translate(50, 410)">
+    <rect x="0" y="0" width="840" height="46" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+    <text x="20" y="28" font-size="13.5" fill="#64748b">Ask a question... (e.g. Which student has highest marks in Class 10A?)</text>
+    <rect x="785" y="6" width="44" height="34" rx="10" fill="#6366f1" />
+    <text x="807" y="27" font-size="14" fill="#fff" text-anchor="middle">➔</text>
+  </g>
+</svg>

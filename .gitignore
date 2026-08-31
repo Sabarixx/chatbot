@@ -1,0 +1,28 @@
+# Python & Virtualenv
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+*.env
+!.env.example
+
+# ChromaDB & Local Vector Indexes
+chroma_db/
+backend/chroma_db/
+*.sqlite3
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloads & Temp
+*.tmp
+*.log
