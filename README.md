@@ -145,8 +145,8 @@ The following diagram illustrates the lifecycle of queries and ingestion streams
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/schoolgpt.git
-cd schoolgpt
+git clone https://github.com/Sabarixx/chatbot.git
+cd chatbot
 
 # Create and activate virtual environment
 python -m venv venv
